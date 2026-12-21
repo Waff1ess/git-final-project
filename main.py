@@ -27,3 +27,7 @@ def generate_race():
     ]
 
     return random.choice(races)
+
+
+def calculate_modifier(stat_value):
+    return (stat_value - 10) // 2
