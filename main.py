@@ -14,3 +14,16 @@ def generate_name():
     ]
 
     return random.choice(names)
+
+def generate_race():
+    races = [
+        "Человек",
+        "Эльф",
+        "Дварф",
+        "Полурослик",
+        "Орк",
+        "Гном",
+        "Тифлинг"
+    ]
+
+    return random.choice(races)
