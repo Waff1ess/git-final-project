@@ -14,6 +14,7 @@ def generate_name():
     ]
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     return random.choice(names)
 
 def roll_dice(sides):
@@ -33,3 +34,33 @@ def assign_stats():
     }
 
     return stats
+=======
+    return random.choice(names)
+
+def generate_race():
+    races = [
+        "Человек",
+        "Эльф",
+        "Дварф",
+        "Полурослик",
+        "Орк",
+        "Гном",
+        "Тифлинг"
+    ]
+
+    return random.choice(races)
+>>>>>>> features
+
+def generate_class():
+    classes = [
+        "Воин",
+        "Маг",
+        "Плут",
+        "Жрец",
+        "Паладин",
+        "Следопыт",
+        "Бард",
+        "Варвар"
+    ]
+
+    return random.choice(classes)
