@@ -49,6 +49,7 @@ def generate_race():
     ]
 
     return random.choice(races)
+<<<<<<< HEAD
 >>>>>>> features
 
 def generate_class():
@@ -64,3 +65,30 @@ def generate_class():
     ]
 
     return random.choice(classes)
+=======
+
+
+def calculate_modifier(stat_value):
+    return (stat_value - 10) // 2
+>>>>>>> features
+
+def generate_backstory():
+    beginnings = [
+        "Родился в маленькой деревне",
+        "Вырос среди кочевников",
+        "Был учеником известного мага",
+        "Потерял память после пьянки",
+        "Когда-то служил королевской армии",
+        "С детства мечтал о приключениях"
+    ]
+
+    endings = [
+        "и теперь ищет древние сокровища.",
+        "и поклялся отомстить гильдии наёмников.",
+        "но однажды решил изменить свою судьбу.",
+        "и надеется раскрыть старую тайну.",
+        "и мечтает стать настоящей легендой.",
+        "и теперь путешествует в поисках ответов."
+    ]
+
+    return f"{random.choice(beginnings)} {random.choice(endings)}"
